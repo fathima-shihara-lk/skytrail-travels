@@ -1,0 +1,635 @@
+
+/* SkyTrail Travels - Main CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background-color: #f7faff;
+    color: #263746;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #163B63;
+}
+
+header {
+    background-color: #163B63;
+    color: white;
+    padding: 20px 7%;
+}
+
+header h1 {
+    color: white;
+}
+
+nav {
+    margin-top: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #F28C28;
+}
+
+main, section {
+    padding: 35px 7%;
+}
+
+h1, h2 {
+    margin-bottom: 18px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+button, .btn {
+    display: inline-block;
+    background-color: #F28C28;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover, .btn:hover {
+    background-color: #d87516;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+form {
+    max-width: 650px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 1px solid #ccd6e0;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+footer {
+    background-color: #163B63;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 10px 5px 0;
+    }
+
+    main, section {
+        padding: 25px 5%;
+    }
+
+    form {
+        padding: 18px;
+    }
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 60px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    font-size: 30px;
+    color: #ffffff;
+    margin: 0;
+}
+
+.logo h1 span {
+    color: #f28c28;
+}
+
+.logo p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: white;
+}
+
+/* Home page cards in one horizontal row */
+
+.popular-packages {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.package-card {
+    width: 100%;
+    margin: 0;
+}
+
+.package-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .popular-packages {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .popular-packages {
+        grid-template-columns: 1fr;
+    }
+}
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.card {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+.card-container {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+   object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Gallery Page Image Display */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 10px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Travel Gallery Design */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.gallery-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    display: block;
+}
+
+
+.gallery-card h3 {
+    margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Package Images */
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Packages Page Images */
+
+.card-container .card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+    background-color: white;
+}
+
+/* Local and International Package Rows */
+
+.package-section-title {
+    margin: 30px 0 20px;
+}
+
+.package-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.package-row .card {
+    margin: 0;
+    min-width: 0;
+}
+
+.package-row .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .package-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .package-row {
+        grid-template-columns: 1fr;
+    }
+}
+/* Travel Package Images */
+
+.package-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.package-row .card {
+    overflow: hidden;
+    background: white;
+}
+
+.package-row .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: #ffffff;
+    display: block;
+}
+
+.package-row .card h2 {
+    font-size: 18px;
+}
+
+@media (max-width: 900px) {
+    .package-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .package-row {
+        grid-template-columns: 1fr;
+    }
+}
+/* Package Layout */
+
+.package-section-title {
+    margin: 30px 0 20px;
+    color: #163B63;
+}
+
+.package-row {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.package-row .card {
+    min-width: 0;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+/* Travel Package Layout */
+
+.package-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.package-row .card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.package-row .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: white;
+    display: block;
+}
+
+@media (max-width: 700px) {
+    .package-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .package-row {
+        grid-template-columns: 1fr;
+    }
+}
+/* SkyTrail Packages - 3 Photos Per Row */
+
+.package-section-title {
+    color: #163B63;
+    margin: 30px 0 20px;
+}
+
+.package-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.package-row .card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 15px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.package-row .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+    .package-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .package-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SkyTrail Travels Package Layout */
+
+.package-section-title {
+    color: #163B63;
+    margin: 30px 0 20px;
+}
+
+.package-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.package-row .card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 15px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.package-row .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+.package-row .card h2 {
+    font-size: 18px;
+    color: #163B63;
+}
+
+.package-row .card p {
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 700px) {
+    .package-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .package-row {
+        grid-template-columns: 1fr;
+    }
+}
+/* SkyTrail Travels Header and Logo */
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    background-color: #163B63;
+    padding: 20px 7%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.logo img {
+    width: 65px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 30px;
+    margin: 0;
+}
+
+.logo p {
+    color: white;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+header nav {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0;
+}
+
+header nav a:hover {
+    color: #F28C28;
+}
