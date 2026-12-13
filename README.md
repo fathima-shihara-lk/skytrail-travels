@@ -10,9 +10,9 @@ Screenshots
 |---|---|
 | ![Home](Home.jpg) | ![Packages](Packages.jpg) |
 
-| Gallery | Bookings |
+| Gallery | Registration |
 |---|---|
-| ![Gallery](Gallery.jpg) | ![Bookings](Bookings.jpg) |
+| ![Registration](Bookings.jpg)) |
 
 | Login | About |
 |---|---|
