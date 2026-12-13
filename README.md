@@ -3,40 +3,36 @@
 A travel booking web application built for the Web Design and Development unit (Pearson BTEC HND Computing, Software Engineering).
 
 Live demo: https://skytrail-fathima.rf.gd
+## Screenshots
 
-Screenshots
+<table>
+  <tr>
+    <td align="center"><b>Home</b><br><img src="Home.jpg" width="400" alt="Home"></td>
+    <td align="center"><b>Packages</b><br><img src="Packages.jpg" width="400" alt="Packages"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Gallery</b><br><img src="Gallery.jpg" width="400" alt="Gallery"></td>
+    <td align="center"><b>Registration</b><br><img src="Bookings.jpg" width="400" alt="Registration"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Login</b><br><img src="Login.jpg" width="400" alt="Login"></td>
+    <td align="center"><b>About</b><br><img src="About.jpg" width="400" alt="About"></td>
+  </tr>
+</table>
 
-| Home | Packages |
-|---|---|
-| ![Home](Home.jpg) | ![Packages](Packages.jpg) |
+### Admin Panel
 
-| Gallery | Registration |
-|---|---|
-| ![Registration](Bookings.jpg)) |
+<table>
+  <tr>
+    <td align="center"><b>Admin Dashboard</b><br><img src="Admin%20Dashboard.jpg" width="400" alt="Admin Dashboard"></td>
+    <td align="center"><b>Customer Management</b><br><img src="Customer%20Management%20.jpg" width="400" alt="Customer Management"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Manage Bookings</b><br><img src="Manages%20booking.jpg" width="400" alt="Manage Bookings"></td>
+    <td align="center"><b>Admin</b><br><img src="Admin.jpg" width="400" alt="Admin"></td>
+  </tr>
+</table>
 
-| Login | About |
-|---|---|
-| ![Login](Login.jpg) | ![About](About.jpg) |
-
- Admin Panel
-
-| Admin Dashboard | Customer Management |
-|---|---|
-| ![Admin Dashboard](Admin%20Dashboard.jpg) | ![Customer Management](Customer%20Management%20.jpg) |
-
-| Manage Bookings | Admin |
-|---|---|
-| ![Manage Bookings](Manages%20booking.jpg) | ![Admin](Admin.jpg) |
-
- Features
-
-- Browse travel packages with photos and details
-- Search packages
-  Customer registration and login
-  Online package booking and "My Bookings" page
-  Contact form and enquiries
-  Photo gallery and About page
-  Admin login and dashboard for managing packages, customers and messages
 
 Tech Stack
 
