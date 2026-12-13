@@ -3,20 +3,19 @@ SkyTrail Travels
 A travel booking web application built for the Web Design and Development unit (Pearson BTEC HND Computing, Software Engineering).
 
 Live demo: https://skytrail-fathima.rf.gd
- Screenshots
+Screenshots
 
 | Home | Packages |
 |---|---|
-| ![Home](screenshots/home.jpg) | ![Packages](screenshots/packages.jpg) |
+| ![Home](home.jpg) | ![Packages](packages.jpg) |
 
 | Gallery | Booking |
 |---|---|
-| ![Gallery](screenshots/gallery.jpg) | ![Booking](screenshots/booking.jpg) |
+| ![Gallery](gallery.jpg) | ![Booking](booking.jpg) |
 
 | Login | Admin Dashboard |
 |---|---|
-| ![Login](screenshots/login.jpg) | ![Admin](screenshots/admin-dashboard.jpg) |
-
+| ![Login](login.jpg) | ![Admin](admin-dashboard.jpg) |
 Features
 Browse travel packages with photos and details
 Search packages
